@@ -24,4 +24,4 @@ A CNN model was trained to classify cats and dogs, achieving 61% classification 
 
 Project Type
 
-Collaborative Academic Project – Introduction to Computer Vision.
+Collaborative Academic Project – Computer Vision.
